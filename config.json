@@ -1,0 +1,68 @@
+{
+  "serverName": "SBWL:Fivem",s
+  "description": "SBWL:Fivem The Five Boroughs Inspired Loading Screen!",
+  "discordUrl": "",
+  "tebexUrl": "Your Url Here",
+
+  "discordCard": {
+    "title": "DISCORD SERVER",
+    "description": "SBWL:Fivem The Five Boroughs Inspired Loading Screen!",
+    "url": ""
+  },
+
+  "team": [
+    {
+      "name": "SCOOM",
+      "role": "Founder",
+      "avatar": ""
+    }
+  ],
+
+  "rules": [
+    "NO CHEATING",
+    "NO METAGAMING",
+    "NO POWERGAMING",
+    "NO BITCHES",
+    "NO DYKES"
+  ],
+
+  "gallery": [
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1511121941162098748/Screenshot_2026-06-01_205225.png?ex=6a23eaba&is=6a22993a&hm=7650b3071096b71abe4712be7222181833c962ab6a2a46d019a4811cb95ca9c6&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509928147749965965/Screenshot_2026-05-29_144639.png?ex=6a24302b&is=6a22deab&hm=5f05a2a5f5576f03a11cc3c024edd4535d3006a23b73535a69e27e28339379e2&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509928148416856315/Screenshot_2026-05-29_123050.png?ex=6a24302b&is=6a22deab&hm=d379e24f5364e3291b8ac0776a3abfe54b83328a71d5ca83dc8ded16a3400343&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509112214055817276/Screenshot_2026-05-19_225114.png?ex=6a248405&is=6a233285&hm=df535037cc805358ef40a8872a5a354230a199d5ca177065ece158b72ba98ab6&"
+  ],
+
+  "music": [
+
+        {
+      "title": "RIP HASTY",
+      "artist": "RealRichlzzo",
+      "cover": "",
+      "src": "https://files.catbox.moe/xlq9po.mp4"
+    },
+
+    
+    {
+      "title": "Time Gone",
+      "artist": "5atfolks",
+      "cover": "",
+      "src": "https://files.catbox.moe/hw6l21.mp4"
+    },
+
+    {
+      "title": "Blankout",
+      "artist": "Mike Mike",
+      "cover": "",
+      "src": "https://files.catbox.moe/ylrhwh.mp4"
+    },
+
+    {
+      "title": "Goat",
+      "artist": "Spidey Mayweather",
+      "cover": "",
+      "src": "https://files.catbox.moe/x9nk6b.mp4"
+    }
+
+  ]
+}
